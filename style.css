@@ -1,0 +1,151 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Tahoma, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.screen {
+    display: none;
+    width: 100%;
+    max-width: 450px;
+    height: 100vh;
+    max-height: 800px;
+    background: #fff8f8;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    flex-direction: column;
+    overflow: hidden;
+    position: relative;
+}
+
+.screen.active {
+    display: flex;
+}
+
+/* صفحه ورود */
+#login-screen {
+    background: linear-gradient(135deg, #ffb347, #ffcc33);
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 40px 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(255, 0, 0, 0.15);
+    width: 100%;
+}
+
+.logo-icon {
+    font-size: 60px;
+    margin-bottom: 15px;
+}
+
+.card h1 {
+    color: #d32f2f;
+    margin-bottom: 10px;
+    font-size: 24px;
+}
+
+.card p {
+    color: #666;
+    margin-bottom: 30px;
+    font-size: 14px;
+}
+
+/* دکمه‌ها و المان‌ها */
+.btn {
+    background: linear-gradient(to right, #ff416c, #ff4b2b);
+    color: white;
+    border: none;
+    padding: 14px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 30px;
+    cursor: pointer;
+    width: 100%;
+    transition: 0.3s;
+    box-shadow: 0 4px 15px rgba(255, 65, 108, 0.4);
+}
+
+.btn:active {
+    transform: scale(0.97);
+}
+
+header {
+    background: linear-gradient(to right, #ffb347, #ffcc33);
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #b71c1c;
+}
+
+.btn-sm {
+    background: #d32f2f;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.content {
+    padding: 20px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.input-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.input-container label {
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #c62828;
+}
+
+textarea {
+    flex: 1;
+    border: 2px solid #ffcc33;
+    border-radius: 12px;
+    padding: 15px;
+    font-size: 16px;
+    resize: none;
+    outline: none;
+    background: #fff;
+    transition: 0.3s;
+}
+
+textarea:focus {
+    border-color: #e53935;
+    box-shadow: 0 0 8px rgba(229, 57, 53, 0.2);
+}
+
+.status {
+    margin-top: 15px;
+    text-align: center;
+    font-size: 14px;
+    color: #e53935;
+    font-weight: bold;
+  }
